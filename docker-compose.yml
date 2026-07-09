@@ -1,0 +1,11 @@
+services:
+  techpack-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./fonts:/app/fonts
+      - ./app:/app/app
+    environment:
+      - PYTHONPATH=/app
+    restart: unless-stopped

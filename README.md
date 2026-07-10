@@ -6,3 +6,5 @@
      -H "Content-Type: multipart/form-data" \
      -F "file=@techpack_img.png" \
      --output translated_output.png
+3. Output image is translated_output.png
+
